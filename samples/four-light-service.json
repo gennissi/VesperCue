@@ -1,0 +1,165 @@
+{
+  "format": "VesperCue",
+  "version": 1,
+  "patch": [
+    {
+      "name": "PAR 1",
+      "start": 1,
+      "count": 3,
+      "red": 1,
+      "green": 2,
+      "blue": 3,
+      "master": 0,
+      "fixed": {},
+      "confirmed": false
+    },
+    {
+      "name": "PAR 2",
+      "start": 4,
+      "count": 3,
+      "red": 1,
+      "green": 2,
+      "blue": 3,
+      "master": 0,
+      "fixed": {},
+      "confirmed": false
+    },
+    {
+      "name": "PAR 3",
+      "start": 7,
+      "count": 3,
+      "red": 1,
+      "green": 2,
+      "blue": 3,
+      "master": 0,
+      "fixed": {},
+      "confirmed": false
+    },
+    {
+      "name": "PAR 4",
+      "start": 10,
+      "count": 3,
+      "red": 1,
+      "green": 2,
+      "blue": 3,
+      "master": 0,
+      "fixed": {},
+      "confirmed": false
+    }
+  ],
+  "scenes": [
+    {
+      "id": "pair",
+      "name": "Red and blue",
+      "lamps": [
+        {
+          "rgb": 16711680,
+          "level": 40
+        },
+        {
+          "rgb": 16639,
+          "level": 40
+        },
+        {
+          "rgb": 16711680,
+          "level": 40
+        },
+        {
+          "rgb": 16639,
+          "level": 40
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "name": "Swap",
+      "lamps": [
+        {
+          "rgb": 16639,
+          "level": 40
+        },
+        {
+          "rgb": 16711680,
+          "level": 40
+        },
+        {
+          "rgb": 16639,
+          "level": 40
+        },
+        {
+          "rgb": 16711680,
+          "level": 40
+        }
+      ]
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "lamps": [
+        {
+          "rgb": 16756816,
+          "level": 40
+        },
+        {
+          "rgb": 16763512,
+          "level": 40
+        },
+        {
+          "rgb": 16756816,
+          "level": 40
+        },
+        {
+          "rgb": 16763512,
+          "level": 40
+        }
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "id": "opening",
+      "name": "Opening",
+      "beatsPerCue": 4,
+      "cues": [
+        {
+          "id": "intro",
+          "name": "Intro",
+          "scene": "pair"
+        },
+        {
+          "id": "verse",
+          "name": "Verse",
+          "scene": "swap"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "Closing",
+      "beatsPerCue": 8,
+      "cues": [
+        {
+          "id": "warm",
+          "name": "Warm wash",
+          "scene": "amber"
+        }
+      ]
+    }
+  ],
+  "groups": {
+    "Centre": [
+      1,
+      2
+    ],
+    "Outer": [
+      0,
+      3
+    ]
+  },
+  "selected": "opening",
+  "fade": 800,
+  "setlist": [
+    "opening",
+    "closing"
+  ]
+}

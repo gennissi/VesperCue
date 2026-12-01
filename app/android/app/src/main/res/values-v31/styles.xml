@@ -1,0 +1,6 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">@color/stage_background</item>
+        <item name="android:windowSplashScreenBackground">@color/stage_background</item>
+    </style>
+</resources>

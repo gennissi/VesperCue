@@ -1,0 +1,14 @@
+.DS_Store
+.venv-dmx/
+
+.idea/
+.github/modernize/
+*.iml
+*.ipa
+*.xcarchive/
+*.mobileprovision
+*.p12
+.env
+.env.*
+firmware/include/wifi_private.h
+app/ios/Flutter/LocalSigning.xcconfig
